@@ -226,6 +226,16 @@ h2 span {
   background: #7bd1ff;
 }
 
+.button-outline {
+  border-color: #42657d;
+  background: rgba(11, 21, 32, .55);
+  color: var(--ink);
+}
+
+.button-outline:hover {
+  background: #14283a;
+}
+
 .button span {
   font-size: 15px;
 }
