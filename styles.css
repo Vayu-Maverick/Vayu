@@ -652,6 +652,160 @@ h2 span {
   line-height: 1.7;
 }
 
+.systems {
+  padding-top: 89px;
+  padding-bottom: 90px;
+  border-top: 1px solid #263648;
+  background: #0c141e;
+}
+
+.systems-heading,
+.comparison-heading,
+.market-heading,
+.risks-heading,
+.team-heading {
+  display: grid;
+  grid-template-columns: 1.1fr .75fr;
+  align-items: end;
+  gap: 12%;
+  margin: 46px 0 40px;
+}
+
+.systems-heading h2,
+.comparison-heading h2,
+.market-heading h2,
+.risks-heading h2,
+.team-heading h2 {
+  margin: 0;
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1.12;
+  letter-spacing: -.06em;
+  font-weight: 600;
+}
+
+.systems-heading h2 span,
+.comparison-heading h2 span,
+.market-heading h2 span,
+.risks-heading h2 span,
+.team-heading h2 span {
+  color: var(--blue);
+}
+
+.systems-heading > p,
+.comparison-heading > p,
+.market-heading > p,
+.risks-heading > p,
+.team-heading > p {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.systems-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #293a4a;
+  border-left: 1px solid #293a4a;
+}
+
+.system-card {
+  min-height: 265px;
+  padding: 23px;
+  border-right: 1px solid #293a4a;
+  border-bottom: 1px solid #293a4a;
+}
+
+.system-index,
+.team-card > span {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--blue);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+.system-card h3,
+.cargo-panel h3,
+.team-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  letter-spacing: -.035em;
+}
+
+.system-card p,
+.cargo-panel p,
+.team-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.system-card ul {
+  margin: 17px 0 0;
+  padding: 13px 0 0;
+  border-top: 1px solid #293a4a;
+  color: #a7b5c2;
+  font-size: 9px;
+  line-height: 1.9;
+  list-style: none;
+}
+
+.system-card li::before {
+  content: "—";
+  margin-right: 7px;
+  color: var(--amber);
+}
+
+.cargo-panel {
+  margin-top: 22px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+  border: 1px solid #34495c;
+  background: #101c29;
+}
+
+.cargo-panel .system-index {
+  margin-bottom: 13px;
+}
+
+.cargo-panel p {
+  max-width: 700px;
+}
+
+.cargo-target {
+  padding-left: 25px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #34495c;
+}
+
+.cargo-target strong {
+  color: var(--amber);
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+  letter-spacing: -.05em;
+}
+
+.cargo-target small {
+  font-size: .56em;
+}
+
+.cargo-target span {
+  max-width: 110px;
+  margin-top: 4px;
+  color: #8193a3;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .13em;
+  line-height: 1.6;
+}
+
 .missions {
   padding-top: 87px;
   padding-bottom: 101px;
@@ -688,6 +842,150 @@ h2 span {
 
 .mission-card p {
   max-width: 420px;
+}
+
+.comparison {
+  padding-top: 85px;
+  padding-bottom: 88px;
+  border-top: 1px solid #263648;
+  background: #0c141e;
+}
+
+.comparison-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #293a4a;
+}
+
+.comparison-table-wrap:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.comparison-table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 10px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #293a4a;
+}
+
+.comparison-table thead th {
+  color: #8ca2b4;
+  background: #111c29;
+  font-size: 8px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.comparison-table tbody th {
+  color: #b7c3cd;
+  font-weight: 600;
+}
+
+.comparison-table td {
+  color: var(--muted);
+}
+
+.comparison-table tbody tr:last-child th,
+.comparison-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.comparison-table th:last-child,
+.comparison-table td:last-child {
+  color: var(--amber);
+}
+
+.market {
+  padding-top: 88px;
+  padding-bottom: 93px;
+  border-top: 1px solid #263648;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #2a3a4b;
+  border-bottom: 1px solid #2a3a4b;
+}
+
+.market-stat {
+  min-height: 125px;
+  padding: 20px 24px 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.market-stat + .market-stat {
+  padding-left: 24px;
+  border-left: 1px solid #2a3a4b;
+}
+
+.market-stat strong {
+  color: var(--amber);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(26px, 3.5vw, 40px);
+  letter-spacing: -.06em;
+}
+
+.market-stat span {
+  max-width: 270px;
+  margin-top: 7px;
+  color: #8193a3;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  line-height: 1.7;
+}
+
+.risks {
+  padding-top: 85px;
+  padding-bottom: 90px;
+  border-top: 1px solid #263648;
+  background: #0c141e;
+}
+
+.risk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid #293a4a;
+  border-left: 1px solid #293a4a;
+}
+
+.risk-card {
+  min-height: 150px;
+  padding: 22px 24px;
+  border-right: 1px solid #293a4a;
+  border-bottom: 1px solid #293a4a;
+}
+
+.risk-card > span {
+  display: block;
+  margin-bottom: 17px;
+  color: var(--amber);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.risk-card h3 {
+  margin: 0 0 9px;
+  font-size: 15px;
+}
+
+.risk-card p {
+  max-width: 450px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
 }
 
 .stage {
@@ -781,6 +1079,35 @@ h2 span {
   font-size: 27px;
 }
 
+.team {
+  padding-top: 87px;
+  padding-bottom: 96px;
+  border-top: 1px solid #263648;
+  background: #0c141e;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid #293a4a;
+  border-left: 1px solid #293a4a;
+}
+
+.team-card {
+  min-height: 145px;
+  padding: 22px 24px;
+  border-right: 1px solid #293a4a;
+  border-bottom: 1px solid #293a4a;
+}
+
+.team-card > span {
+  margin-bottom: 17px;
+}
+
+.team-button {
+  margin-top: 24px;
+}
+
 .site-footer {
   min-height: 82px;
   padding: 0 7.3%;
@@ -849,6 +1176,14 @@ h2 span {
   .section-wrap {
     padding-left: 8%;
     padding-right: 8%;
+  }
+
+  .systems-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .system-card:last-child {
+    grid-column: 1 / -1;
   }
 
   .stage {
@@ -990,7 +1325,12 @@ h2 span {
   .section-heading,
   .specs-heading,
   .missions-heading,
-  .concept-heading {
+  .concept-heading,
+  .systems-heading,
+  .comparison-heading,
+  .market-heading,
+  .risks-heading,
+  .team-heading {
     display: block;
     margin: 39px 0 32px;
   }
@@ -998,14 +1338,24 @@ h2 span {
   .section-heading h2,
   .concept-heading h2,
   .specs-heading h2,
-  .missions-heading h2 {
+  .missions-heading h2,
+  .systems-heading h2,
+  .comparison-heading h2,
+  .market-heading h2,
+  .risks-heading h2,
+  .team-heading h2 {
     font-size: 42px;
   }
 
   .section-heading > p,
   .concept-heading > p,
   .specs-heading > p,
-  .missions-heading > p {
+  .missions-heading > p,
+  .systems-heading > p,
+  .comparison-heading > p,
+  .market-heading > p,
+  .risks-heading > p,
+  .team-heading > p {
     margin-top: 17px;
   }
 
@@ -1067,6 +1417,56 @@ h2 span {
 
   .spec strong {
     font-size: 27px;
+  }
+
+  .systems,
+  .comparison,
+  .market,
+  .risks,
+  .team {
+    padding-top: 70px;
+    padding-bottom: 76px;
+  }
+
+  .systems-grid,
+  .market-grid,
+  .risk-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .system-card:last-child {
+    grid-column: auto;
+  }
+
+  .system-card,
+  .risk-card,
+  .team-card {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .cargo-panel {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .cargo-target {
+    padding: 13px 0 0;
+    border-top: 1px solid #34495c;
+    border-left: 0;
+  }
+
+  .market-stat,
+  .market-stat + .market-stat {
+    min-height: 104px;
+    padding: 16px 0;
+    border-left: 0;
+  }
+
+  .market-stat + .market-stat {
+    border-top: 1px solid #2a3a4b;
   }
 
   .missions {
