@@ -844,6 +844,73 @@ h2 span {
   max-width: 420px;
 }
 
+.survey-variant {
+  margin-top: 30px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 30px;
+  border: 1px solid rgba(69, 186, 255, .3);
+  background: linear-gradient(110deg, rgba(20, 54, 75, .48), rgba(12, 24, 36, .72));
+}
+
+.survey-copy h3,
+.founder-profile h3 {
+  margin: 14px 0 10px;
+  font-size: 21px;
+  letter-spacing: -.04em;
+}
+
+.survey-copy p {
+  max-width: 620px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.survey-copy .survey-note {
+  margin-top: 10px;
+  color: #78899a;
+  font-size: 10px;
+}
+
+.survey-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.survey-metrics > div {
+  min-height: 104px;
+  padding: 18px 16px;
+  border-left: 1px solid #34516a;
+  background: rgba(4, 12, 20, .28);
+}
+
+.survey-metrics strong {
+  display: block;
+  color: var(--ink);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(24px, 3vw, 36px);
+  letter-spacing: -.06em;
+}
+
+.survey-metrics small {
+  color: var(--blue);
+  font-size: .48em;
+}
+
+.survey-metrics span {
+  display: block;
+  margin-top: 6px;
+  color: #91a4b5;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
 .comparison {
   padding-top: 85px;
   padding-bottom: 88px;
@@ -1106,6 +1173,24 @@ h2 span {
 
 .team-button {
   margin-top: 24px;
+}
+
+.founder-profile {
+  margin-top: 28px;
+  padding: 22px 24px;
+  border-left: 2px solid var(--blue);
+  background: rgba(15, 30, 44, .75);
+}
+
+.founder-profile h3 {
+  margin-top: 10px;
+}
+
+.founder-profile p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
 }
 
 .site-footer {
@@ -1476,6 +1561,11 @@ h2 span {
 
   .mission-grid {
     grid-template-columns: 1fr;
+  }
+
+  .survey-variant {
+    grid-template-columns: 1fr;
+    padding: 22px;
   }
 
   .mission-card {

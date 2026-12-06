@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vayu-maverick.github.io/Vayu/sitemap.xml
