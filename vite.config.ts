@@ -29,6 +29,19 @@ export default defineConfig(({ mode }) => {
 frontendAssets(),
 react(),
       tailwindcss(),
+      {
+        name: 'include-pitch-deck',
+        apply: 'build',
+        generateBundle() {
+          // Keep the same download URL in the static source and the Vite build.
+          const fileName = 'TeamVayu_ATLAS_Pitch (2).pdf'
+          this.emitFile({
+            type: 'asset',
+            fileName,
+            source: fs.readFileSync(path.resolve(__dirname, fileName)),
+          })
+        },
+      },
       figmaSiteConfiguration(siteConfiguration),
       figmaPublicDirSync(),
       figmaErrorOverlayReplay(),
