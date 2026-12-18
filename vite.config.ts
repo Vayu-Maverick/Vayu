@@ -18,6 +18,12 @@ export default defineConfig(({ mode }) => {
     build: {
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
+      rolldownOptions: {
+        input: [
+          path.resolve(__dirname, 'index.html'),
+          path.resolve(__dirname, 'appendix.html'),
+        ],
+      },
     },
     plugins: [
 frontendAssets(),

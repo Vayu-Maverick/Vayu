@@ -1252,6 +1252,106 @@ h2 span {
   background: #6e2e1b;
 }
 
+.appendix-nav[aria-current="page"] {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.note-ref {
+  margin-left: .2em;
+  font: 700 12px/0 "DM Sans", sans-serif;
+}
+
+.note-ref a {
+  display: inline-grid;
+  min-width: 22px;
+  min-height: 22px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.note-ref a:hover {
+  border-color: var(--blue);
+  background: var(--night-soft);
+}
+
+.appendix-page {
+  max-width: 1250px;
+  margin-inline: auto;
+  padding-block: clamp(44px, 7vw, 92px);
+}
+
+.appendix-heading {
+  max-width: 60ch;
+  margin-bottom: 36px;
+}
+
+.appendix-heading p:last-child,
+.appendix-notes p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.appendix-notes {
+  margin: 0 0 36px;
+  padding-left: 2.1rem;
+  border-top: 1px solid var(--line);
+}
+
+.appendix-notes li {
+  padding: 24px 14px 14px;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 20px;
+}
+
+.appendix-notes li::marker {
+  color: var(--blue);
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.appendix-notes li:target {
+  background: var(--night-soft);
+}
+
+.appendix-notes li:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.appendix-notes h2 {
+  margin-bottom: 8px;
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.appendix-notes p {
+  margin-bottom: 8px;
+}
+
+.note-returns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.note-returns a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (min-width: 1500px) {
   .site-header,
   .hero,
@@ -1331,9 +1431,10 @@ h2 span {
 
   nav {
     gap: 12px;
+    flex-wrap: wrap;
   }
 
-  nav a:not(.nav-link):not(.survey-nav) {
+  nav a:not(.nav-link):not(.survey-nav):not(.appendix-nav) {
     display: none;
   }
 
