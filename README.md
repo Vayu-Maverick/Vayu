@@ -1,12 +1,14 @@
 # Vayu
 
-Vayu is Team Vayu's concept for an autonomous, heavy-lift airship designed to deliver cargo to remote locations without relying on runway infrastructure. The project also proposes a smaller airship for ground mapping and survey missions.
+At Vayu, we’re studying an autonomous heavy-lift airship that could deliver cargo to remote locations without a runway. We’re also exploring a smaller airship for ground mapping and survey missions.
 
 **Founder and Lead Engineer:** Kabeer Dave
 
 ## Project concept
 
 The heavy-lift proposal combines a buoyant hull, distributed electric propulsion, autonomous flight systems with remote oversight, and winch-lowered cargo pods. A separate smaller-airship concept is intended to support long-endurance mapping and surveying.
+
+A proposed ground tethering system would help keep the heavy-lift airship in place when parked in stronger winds. Mooring loads, anchor requirements, and safe wind and gust limits have not been validated.
 
 ```mermaid
 flowchart LR

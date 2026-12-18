@@ -3,17 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#080d15">
-    <meta name="description" content="Meet Vayu, Team Vayu's airship concept led by founder and lead engineer Kabeer Dave. Explore heavy-lift transport and a smaller 4–5-day mapping and survey airship concept.">
+    <meta name="theme-color" content="#0b0d10">
+    <meta name="description" content="At Vayu, we study autonomous heavy-lift airships and a smaller aircraft for long-endurance mapping. Founded and led by Kabeer Dave.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://vayu-maverick.github.io/Vayu/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Vayu Airships — Heavy lift and aerial survey concepts">
-    <meta property="og:description" content="Explore Team Vayu's airship concepts, including a smaller mapping and survey aircraft with proposed 4–5-day endurance and 50 km² coverage per flight.">
+    <meta property="og:description" content="Explore our heavy-lift concept and our smaller survey airship, with proposed targets of 4–5 days of endurance and up to 50 km² per flight.">
     <meta property="og:url" content="https://vayu-maverick.github.io/Vayu/">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Vayu Airships — Heavy lift and aerial survey concepts">
-    <meta name="twitter:description" content="Meet Team Vayu founder and lead engineer Kabeer Dave. Explore the heavy-lift airship and smaller mapping and survey concept.">
+    <meta name="twitter:description" content="Explore our heavy-lift and aerial survey concepts, led by founder and lead engineer Kabeer Dave.">
     <title>Vayu Airships | Heavy Lift, Mapping &amp; Survey</title>
     <script type="application/ld+json">
       {
@@ -23,7 +23,7 @@
             "@type": "Organization",
             "name": "Team Vayu",
             "url": "https://vayu-maverick.github.io/Vayu/",
-            "description": "Team Vayu develops concept studies for autonomous heavy-lift and aerial survey airships.",
+            "description": "We develop concept studies for autonomous heavy-lift and aerial survey airships.",
             "founder": {
               "@type": "Person",
               "name": "Kabeer Dave",
@@ -41,93 +41,50 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header" id="top">
       <a class="brand" href="#top" aria-label="Vayu home">
         <span class="brand-mark" aria-hidden="true">V</span>
         <span class="brand-name">TEAM <strong>VAYU</strong></span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#concept">The concept</a>
+        <a class="heavy-nav" href="#concept">Heavy lift</a>
+        <a class="survey-nav" href="#survey-variant">Survey</a>
         <a href="#systems">Systems</a>
-        <a href="#missions">Applications</a>
-        <a href="#survey-variant">Survey variant</a>
-        <a href="#team">The team</a>
-        <a class="nav-link" href="https://github.com/Vayu-Maverick/vayu">Project on GitHub <span aria-hidden="true">↗</span></a>
+        <a href="#team">About us</a>
+        <a class="appendix-nav" href="appendix.html">Appendix</a>
+        <a class="nav-link" href="https://github.com/Vayu-Maverick/vayu">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
-    <main id="top">
+    <main id="root">
       <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-frame">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> A 2026 concept proposal <span class="eyebrow-divider">/</span> Team Vayu</p>
-          <h1 id="hero-title">Heavy lift,<br><span>reimagined.</span></h1>
-          <p class="hero-intro">Vayu is a concept for an autonomous heavy-lift airship—imagined to carry outsized cargo to places conventional transport can’t easily reach.</p>
-          <div class="hero-actions">
-            <a class="button" href="#concept">Explore the concept <span aria-hidden="true">↓</span></a>
-            <a class="button button-outline" href="TeamVayu_ATLAS_Pitch%20(2).pdf" download>Download pitch deck <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#stage">What stage is Vayu at? <span aria-hidden="true">↗</span></a>
+          <p class="eyebrow">01 / Heavy-lift concept</p>
+          <div class="founder-byline">
+            <a href="#team">Kabeer Dave</a>
+            <span>Founder &amp; Lead Engineer</span>
           </div>
-          <p class="hero-note">Early-stage proposal. Specifications are targets, not verified performance.</p>
+          <h1 id="hero-title">Heavy lift.<br><span>No runway.</span></h1>
+          <p class="hero-intro">We’re studying how an autonomous airship could carry outsized cargo to places a cargo plane can’t land.</p>
+          <div class="hero-actions">
+            <a class="button" href="#concept">Read the concept <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="TeamVayu_ATLAS_Pitch%20(2).pdf" download>Pitch deck (PDF) <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note" id="ref-heavy-lift"><a href="#stage">Project status</a> · Heavy-lift design targets<sup class="note-ref"><a href="appendix.html#note-1" aria-label="Appendix note 1: Heavy-lift design targets">1</a></sup></p>
         </div>
 
-        <div class="hero-art">
-          <div class="art-topline"><span>VA / 01</span><span>CONCEPT STUDY</span></div>
-          <svg class="airship-art" viewBox="0 0 820 470" role="img" aria-labelledby="airship-title airship-desc">
-            <title id="airship-title">Concept illustration of the Vayu heavy-lift airship</title>
-            <desc id="airship-desc">A long, streamlined airship with a solar array, three propulsors, and a cargo pod lowered on winch lines.</desc>
-            <defs>
-              <linearGradient id="hull" x1="0" x2="0.9" y1="0" y2="1">
-                <stop offset="0" stop-color="#f0f4f4"/>
-                <stop offset=".48" stop-color="#a8bac7"/>
-                <stop offset="1" stop-color="#526d80"/>
-              </linearGradient>
-              <linearGradient id="hullShade" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0" stop-color="#18324a"/>
-                <stop offset="1" stop-color="#091722"/>
-              </linearGradient>
-              <linearGradient id="pod" x1="0" x2="1">
-                <stop offset="0" stop-color="#f1ae3c"/>
-                <stop offset="1" stop-color="#d47a25"/>
-              </linearGradient>
-              <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-                <feGaussianBlur stdDeviation="22"/>
-              </filter>
-            </defs>
-            <circle cx="570" cy="145" r="115" fill="#148ed4" opacity=".14" filter="url(#glow)"/>
-            <ellipse cx="432" cy="400" rx="290" ry="19" fill="#050a10" opacity=".5"/>
-            <path d="M92 235C132 144 261 93 422 89c156-4 288 45 329 116 11 19 11 36 0 54-41 71-173 120-329 116-161-4-290-55-330-146-7-15-7-30 0-44Z" fill="url(#hull)" stroke="#d8e6e9" stroke-width="2"/>
-            <path d="M107 239c101 52 503 54 637-8-20 66-151 112-314 111-159-1-284-38-323-103Z" fill="url(#hullShade)" opacity=".95"/>
-            <path d="M125 222c83-64 501-101 612-10" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="3"/>
-            <path d="M210 155c107-39 329-43 447 0" fill="none" stroke="#238ed1" stroke-width="8" stroke-linecap="round"/>
-            <path d="M221 155c106-34 316-38 425 0" fill="none" stroke="#88d8ff" stroke-opacity=".55" stroke-width="2"/>
-            <g fill="#e9b64d" stroke="#192e3e" stroke-width="4">
-              <circle cx="242" cy="349" r="24"/>
-              <circle cx="426" cy="371" r="24"/>
-              <circle cx="617" cy="344" r="24"/>
-            </g>
-            <g fill="#0b1722" opacity=".8">
-              <circle cx="242" cy="349" r="8"/>
-              <circle cx="426" cy="371" r="8"/>
-              <circle cx="617" cy="344" r="8"/>
-            </g>
-            <path d="M351 360v58m150-53v53" stroke="#e9b64d" stroke-width="2" stroke-dasharray="5 6" opacity=".9"/>
-            <path d="M330 416h192l-12 57H343Z" fill="url(#pod)" stroke="#ffd277" stroke-width="2"/>
-            <path d="M347 430h158m-153 14h149m-144 14h140" stroke="#70451f" stroke-opacity=".55" stroke-width="2"/>
-            <path d="m407 90-18-36 11-2 42 39m175 8 24-29 10 5-11 38" fill="#8399a5" stroke="#d8e6e9" stroke-width="2"/>
-            <g class="art-label">
-              <path d="M254 111v-33h90" fill="none" stroke="#64c8ff"/>
-              <text x="350" y="81">SOLAR-ASSISTED ARRAY</text>
-              <path d="M604 377h92v-30" fill="none" stroke="#ffc04f"/>
-              <text x="704" y="343">WINCH-LOWERED</text>
-              <text x="704" y="359">CARGO POD</text>
-            </g>
-          </svg>
-          <div class="art-caption"><span class="caption-dot"></span> CONCEPT ILLUSTRATION <span class="caption-note">· NOT TO SCALE</span></div>
-          <span class="art-coordinate">20° / 120° / 240°</span>
+        <figure class="archive-figure hero-photo">
+          <img src="images/graf-zeppelin.jpg" width="937" height="626" fetchpriority="high" alt="The Graf Zeppelin floats above a crowd of spectators." onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+          <p class="photo-fallback" hidden>Photo unavailable. The original is linked below.</p>
+          <figcaption>
+            <div><strong>Graf Zeppelin, 1930</strong><br>Archival reference, not the Vayu design</div>
+            <div class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:ZeppelinLZ127a.jpg">Alexander Cohrs / Grombo</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></div>
+          </figcaption>
+        </figure>
         </div>
 
         <div class="hero-stats" aria-label="Proposed design targets">
@@ -136,27 +93,47 @@
           <div><strong>80 <small>km/h</small></strong><span>CRUISE TARGET</span></div>
           <div><strong>0</strong><span>ONBOARD CREW TARGET</span></div>
         </div>
-        <a class="scroll-cue" href="#challenge"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="survey-variant section-wrap" id="survey-variant" aria-labelledby="survey-title">
+        <div class="survey-copy">
+          <p class="eyebrow">02 / Vayu Survey</p>
+          <h2 id="survey-title">More time<br><span>to map.</span></h2>
+          <p>We’re exploring a smaller airship that could stay aloft for days and map a large site in a single flight.</p>
+          <dl class="survey-metrics" aria-label="Proposed survey targets">
+            <div><dt>Endurance</dt><dd>4–5 <small>days</small></dd></div>
+            <div><dt>Coverage per flight</dt><dd><small>up to</small> 50 <small>km²</small></dd></div>
+          </dl>
+          <p class="survey-note" id="ref-survey">Survey design targets<sup class="note-ref"><a href="appendix.html#note-2" aria-label="Appendix note 2: Survey variant">2</a></sup></p>
+        </div>
+        <figure class="archive-figure">
+          <img src="images/goodyear-puritan.jpg" width="944" height="615" loading="lazy" decoding="async" alt="The Goodyear Puritan blimp at the 1933 Chicago World’s Fair." onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+          <p class="photo-fallback" hidden>Photo unavailable. The original is linked below.</p>
+          <figcaption>
+            <div><strong>Goodyear Puritan, 1933</strong><br>Archival reference, not the survey variant</div>
+            <div class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Goodyear_Blimp%2C_1933_Chicago_Worlds_Fair.jpg">Robin Riat &amp; Katherine Gray</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></div>
+          </figcaption>
+        </figure>
       </section>
 
       <section class="challenge section-wrap" id="challenge" aria-labelledby="challenge-title">
         <div class="section-kicker"><span>01</span> THE CHALLENGE</div>
         <div class="section-heading">
-          <h2 id="challenge-title">Some places are still<br><span>hard to reach.</span></h2>
-          <p>The pitch deck frames heavy-lift logistics as an access problem: aircraft need suitable airports, helicopters have limited lift at high operating cost, and road or sea freight cannot serve every remote location.</p>
+          <h2 id="challenge-title">Where freight gets stuck</h2>
+          <p>We started with an access problem: cargo planes need airports, helicopters have limited lift, and some sites are beyond the reach of roads and ports.</p>
         </div>
         <div class="challenge-grid">
           <article class="challenge-card">
             <span class="card-symbol" aria-hidden="true">↗</span>
             <p class="card-index">01 / AIR</p>
             <h3>Infrastructure-bound</h3>
-            <p>The proposal compares Vayu with cargo aircraft that depend on airports and ground-handling infrastructure.</p>
+            <p>We want to reach sites without relying on airports or dedicated ground-handling infrastructure.</p>
           </article>
           <article class="challenge-card">
             <span class="card-symbol" aria-hidden="true">⌁</span>
             <p class="card-index">02 / LIFT</p>
             <h3>Specialist capacity</h3>
-            <p>The deck estimates heavy-lift helicopters top out around 20 tonnes, with high operating costs.</p>
+            <p id="ref-helicopters">For our comparison, we used an estimate of about 20 tonnes for heavy-lift helicopters, with high operating costs.<sup class="note-ref"><a href="appendix.html#note-3" aria-label="Appendix note 3: Transport comparisons">3</a></sup></p>
           </article>
           <article class="challenge-card">
             <span class="card-symbol" aria-hidden="true">◎</span>
@@ -171,35 +148,34 @@
         <div class="section-wrap concept-inner">
           <div class="section-kicker"><span>02</span> THE VAYU CONCEPT</div>
           <div class="concept-heading">
-            <h2 id="concept-title">A different route<br>to <span>heavy lift.</span></h2>
-            <p>The proposal combines a buoyant 240-metre hull, distributed electric propulsion, autonomous flight systems, and winch-lowered ISO cargo pods in a runway-independent concept.</p>
+            <h2 id="concept-title">How we’d carry cargo</h2>
+            <p id="ref-concept">Our heavy-lift concept pairs a 240-metre hull with distributed electric propulsion, autonomous flight systems, and cargo pods lowered by winch.<sup class="note-ref"><a href="appendix.html#note-4" aria-label="Appendix note 4: Systems and engineering risks">4</a></sup></p>
           </div>
           <div class="concept-grid">
             <article class="concept-card">
               <span class="concept-number">01</span>
-              <div><h3>Lift &amp; structure</h3><p>A proposed non-pressurised teardrop hull uses an internal lightweight lattice frame. The deck describes hydrogen as primary lift gas and helium safety envelopes as a backup architecture.</p></div>
+              <div><h3>Lift &amp; structure</h3><p>We propose a non-pressurised teardrop hull with a lightweight inner frame, hydrogen for primary lift, and helium safety envelopes as a backup.</p></div>
               <span class="concept-tag">240 M HULL TARGET</span>
             </article>
             <article class="concept-card">
               <span class="concept-number">02</span>
-              <div><h3>Propulsion &amp; energy</h3><p>Three electric variable-pitch propulsors sit at 120-degree intervals for vectored thrust. A dorsal photovoltaic array is proposed to extend range.</p></div>
+              <div><h3>Propulsion &amp; energy</h3><p>Our concept spaces three electric variable-pitch propulsors 120 degrees apart for vectored thrust and puts a solar array on top of the hull to help extend range.</p></div>
               <span class="concept-tag">ELECTRIC · SOLAR-ASSISTED</span>
             </article>
             <article class="concept-card">
               <span class="concept-number">03</span>
-              <div><h3>Cargo delivery</h3><p>Four proposed winches, rated at up to 75 tonnes each, lower 20- or 40-foot ISO-compatible cargo pods while the airship hovers.</p></div>
+              <div><h3>Cargo delivery</h3><p>We propose using four winches, each with a capacity target of up to 75 tonnes, to lower 20- or 40-foot ISO-compatible cargo pods while the airship hovers.</p></div>
               <span class="concept-tag">UP TO 4 WINCHES PROPOSED</span>
             </article>
           </div>
-          <div class="concept-footnote"><span class="footnote-mark">!</span><p>All systems shown are conceptual. Detailed design, engineering analysis, testing, and regulatory work remain ahead.</p></div>
         </div>
       </section>
 
       <section class="specs section-wrap" aria-labelledby="specs-title">
         <div class="section-kicker"><span>03</span> DESIGN TARGETS</div>
         <div class="specs-heading">
-          <h2 id="specs-title">Big ideas.<br><span>Open questions.</span></h2>
-          <p>Figures below are proposal targets from the concept study—not certified, tested, or demonstrated operating capabilities.</p>
+          <h2 id="specs-title">The airship in numbers</h2>
+          <p id="ref-specs">Our proposed specifications for the heavy-lift concept.<sup class="note-ref"><a href="appendix.html#note-1" aria-label="Appendix note 1: Heavy-lift design targets">1</a></sup></p>
         </div>
         <div class="spec-grid">
           <div class="spec"><strong>240 <small>m</small></strong><span>HULL LENGTH</span></div>
@@ -217,20 +193,19 @@
           <div class="spec"><strong>50 <small>m</small></strong><span>PROPOSED WINCH TRAVEL</span></div>
           <div class="spec"><strong>0–30 <small>m</small></strong><span>HOVER HEIGHT AGL</span></div>
         </div>
-        <p class="spec-caption"><span class="caption-dot"></span> PROPOSAL FIGURES · NOT TESTED OR CERTIFIED · SUBJECT TO DETAILED ENGINEERING AND VALIDATION</p>
       </section>
 
       <section class="systems section-wrap" id="systems" aria-labelledby="systems-title">
         <div class="section-kicker"><span>04</span> PROPOSED SYSTEMS</div>
         <div class="systems-heading">
-          <h2 id="systems-title">Designed as<br><span>one system.</span></h2>
-          <p>These are architectural ideas from the pitch deck—not completed engineering, verified performance, or demonstrated safety measures.</p>
+          <h2 id="systems-title">Airframe, power &amp; operations</h2>
+          <p id="ref-systems">Here’s how we’re approaching the airframe, propulsion, and flight systems.<sup class="note-ref"><a href="appendix.html#note-4" aria-label="Appendix note 4: Systems and engineering risks">4</a></sup></p>
         </div>
         <div class="systems-grid">
           <article class="system-card">
             <span class="system-index">01 / STRUCTURE &amp; LIFT</span>
             <h3>A lightweight frame inside the hull</h3>
-            <p>The deck proposes eight longitudinal carbon-fibre longerons and five structural ring formers. Its target dimensions are a 240 m hull and 48 m maximum diameter.</p>
+            <p>We propose eight longitudinal carbon-fibre longerons and five structural ring formers. Our target dimensions are 240 m in length and 48 m at the widest point.</p>
             <ul>
               <li>Non-pressurised teardrop envelope</li>
               <li>Hydrogen primary lift; helium safety envelopes</li>
@@ -240,7 +215,7 @@
           <article class="system-card">
             <span class="system-index">02 / PROPULSION &amp; POWER</span>
             <h3>Distributed electric thrust</h3>
-            <p>Three variable-pitch propulsors are proposed around the hull at 120-degree intervals, with a distributed 800 V DC power bus.</p>
+            <p>We propose powering three variable-pitch propulsors through a distributed 800 V DC power bus.</p>
             <ul>
               <li>12 m proposed propeller diameter</li>
               <li>Approx. 1,800 m² dorsal solar array</li>
@@ -250,7 +225,7 @@
           <article class="system-card">
             <span class="system-index">03 / AUTONOMY &amp; OPERATIONS</span>
             <h3>Uncrewed, with remote oversight</h3>
-            <p>The concept outlines triple-redundant Pixhawk 6X flight stacks, a mission-planning flight-management system, obstacle avoidance, and geofencing.</p>
+            <p>We propose triple-redundant Pixhawk 6X flight stacks, a flight management system for mission planning, obstacle avoidance, and geofencing.</p>
             <ul>
               <li>Satcom and 4G LTE dual-link communications</li>
               <li>Encrypted TLS 1.3 command channel proposed</li>
@@ -264,46 +239,40 @@
           <div>
             <span class="system-index">CARGO SYSTEM / RUNWAY-INDEPENDENT DELIVERY</span>
             <h3>Hover, lower, and release.</h3>
-            <p>The pitch proposes up to four winches at 75 tonnes each, a 50 m winch travel target, and station-keeping up to 30 m above ground level. Active load-balancing sensors are intended to reduce cargo swing.</p>
+            <p>We’re targeting up to four winches at 75 tonnes each, 50 m of winch travel, and station-keeping up to 30 m above ground. We propose using load-balancing sensors to reduce cargo swing.</p>
           </div>
           <div class="cargo-target"><strong>4 × 75 <small>t</small></strong><span>PROPOSED WINCH CAPACITY</span></div>
         </div>
-        <p class="spec-caption"><span class="caption-dot"></span> ALL SYSTEMS AND PERFORMANCE FIGURES ARE CONCEPT-PHASE PROPOSALS; FEASIBILITY, SAFETY, AND CERTIFICATION REMAIN TO BE ESTABLISHED.</p>
+        <article class="cargo-panel" id="ground-tethering" aria-labelledby="tethering-title">
+          <div>
+            <span class="system-index">GROUND OPERATIONS / PROPOSED MOORING</span>
+            <h3 id="tethering-title">Ground tethering in stronger winds</h3>
+            <p id="ref-mooring">We propose tethering the parked airship to secured ground anchor points to help limit drift as winds pick up.<sup class="note-ref"><a href="appendix.html#note-5" aria-label="Appendix note 5: Ground tethering and wind limits">5</a></sup></p>
+          </div>
+        </article>
       </section>
 
       <section class="missions section-wrap" id="missions" aria-labelledby="missions-title">
         <div class="section-kicker"><span>05</span> POSSIBLE APPLICATIONS</div>
         <div class="missions-heading">
-          <h2 id="missions-title">Designed around<br><span>hard-to-reach work.</span></h2>
-          <p>Use cases proposed in the deck. Each would depend on technical feasibility, safety, regulation, and further development.</p>
+          <h2 id="missions-title">Where Vayu might help</h2>
+          <p id="ref-applications">These are the missions we’re exploring.<sup class="note-ref"><a href="appendix.html#note-6" aria-label="Appendix note 6: Possible applications">6</a></sup></p>
         </div>
         <div class="mission-grid">
           <article class="mission-card"><span>01 / INFRASTRUCTURE</span><h3>Remote construction</h3><p>Explore delivery of turbines, towers, and equipment to wind farms, mountain projects, and off-grid sites.</p></article>
           <article class="mission-card"><span>02 / HUMANITARIAN</span><h3>Disaster relief</h3><p>Study how heavy cargo such as supplies, generators, and medical equipment could reach cut-off areas.</p></article>
           <article class="mission-card"><span>03 / ENERGY &amp; MINING</span><h3>Remote operations</h3><p>Consider moving drilling rigs, mining machinery, and fuel to sites without road or port access.</p></article>
-          <article class="mission-card"><span>04 / FREIGHT</span><h3>Lower-emission logistics</h3><p>The deck proposes buoyant lift with solar-assisted range as an alternative to conventional air freight.</p></article>
-          <article class="mission-card"><span>05 / DEFENCE &amp; LOGISTICS</span><h3>Autonomous resupply</h3><p>The proposal includes long-range resupply for forward bases; this is an unvalidated concept application.</p></article>
-          <article class="mission-card"><span>06 / SPACE ACCESS</span><h3>Heavy-lift launches</h3><p>The deck also explores a high-altitude balloon or orbital staging role for micro-satellite launches.</p></article>
+          <article class="mission-card"><span>04 / FREIGHT</span><h3>Lower-emission logistics</h3><p>We’re studying buoyant lift and solar-assisted range as an alternative to conventional air freight.</p></article>
+          <article class="mission-card"><span>05 / LOGISTICS</span><h3>Autonomous resupply</h3><p>Our concept also considers long-range resupply.</p></article>
+          <article class="mission-card"><span>06 / SPACE ACCESS</span><h3>Heavy-lift launches</h3><p>We’re exploring a possible high-altitude balloon or orbital staging role for micro-satellite launches.</p></article>
         </div>
-        <article class="survey-variant" id="survey-variant" aria-labelledby="survey-title">
-          <div class="survey-copy">
-            <span class="system-index">SMALLER AIRSHIP / GROUND MAPPING &amp; SURVEY</span>
-            <h3 id="survey-title">A survey platform for broad coverage.</h3>
-            <p>A smaller version of the Vayu airship is intended for ground mapping and surveying. Concept targets are 4–5 days of endurance and the ability to map up to 50 km² in a single flight.</p>
-            <p class="survey-note">Early-stage proposal targets, not demonstrated or validated performance.</p>
-          </div>
-          <div class="survey-metrics" aria-label="Proposed mapping airship targets">
-            <div><strong>4–5 <small>days</small></strong><span>PROPOSED ENDURANCE</span></div>
-            <div><strong>50 <small>km²</small></strong><span>AREA PER FLIGHT</span></div>
-          </div>
-        </article>
       </section>
 
       <section class="comparison section-wrap" aria-labelledby="comparison-title">
-        <div class="section-kicker"><span>06</span> THE DECK'S COMPARISON</div>
+        <div class="section-kicker"><span>06</span> TRANSPORT COMPARISON</div>
         <div class="comparison-heading">
-          <h2 id="comparison-title">A proposed place<br><span>in the mix.</span></h2>
-          <p>These are the pitch deck's comparison figures and labels, not an independent analysis. Vayu's column describes unverified design targets.</p>
+          <h2 id="comparison-title">Vayu and other ways to move freight</h2>
+          <p id="ref-comparison">This comparison comes from our pitch deck. The Vayu column lists our design targets.<sup class="note-ref"><a href="appendix.html#note-3" aria-label="Appendix note 3: Transport comparisons">3</a></sup></p>
         </div>
         <div class="comparison-table-wrap" role="region" aria-label="Transport comparison from the pitch deck" tabindex="0">
           <table class="comparison-table">
@@ -311,7 +280,7 @@
               <tr><th scope="col">Deck comparison</th><th scope="col">Cargo aircraft</th><th scope="col">Heavy helicopter</th><th scope="col">Sea freight</th><th scope="col">Vayu proposal</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Max payload</th><td>~100 t</td><td>~20 t</td><td>Unlimited*</td><td>300 t</td></tr>
+              <tr><th scope="row">Max payload</th><td>~100 t</td><td>~20 t</td><td>“Unlimited”<sup class="note-ref"><a href="appendix.html#note-3" aria-label="Appendix note 3: Sea-freight capacity">3</a></sup></td><td>300 t</td></tr>
               <tr><th scope="row">Range</th><td>~15,000 km</td><td>~800 km</td><td>Global</td><td>12,000 km</td></tr>
               <tr><th scope="row">Crew listed</th><td>4+</td><td>2</td><td>4</td><td>0 target</td></tr>
               <tr><th scope="row">Ground access</th><td>Airport</td><td>No airport</td><td>Port</td><td>No runway target</td></tr>
@@ -319,14 +288,13 @@
             </tbody>
           </table>
         </div>
-        <p class="spec-caption">* “UNLIMITED” IS THE DECK'S LABEL FOR SEA-FREIGHT CAPACITY; ACTUAL CAPACITY IS VESSEL- AND ROUTE-DEPENDENT. ALL COMPARISON FIGURES ARE UNVERIFIED DECK CLAIMS.</p>
       </section>
 
       <section class="market section-wrap" aria-labelledby="market-title">
         <div class="section-kicker"><span>07</span> MARKET CONTEXT</div>
         <div class="market-heading">
-          <h2 id="market-title">A large market<br><span>to investigate.</span></h2>
-          <p>The figures below are estimates quoted in the pitch deck. The deck does not provide supporting sources or methodology; they are not independently verified.</p>
+          <h2 id="market-title">The market estimates</h2>
+          <p id="ref-market">Estimates and forecasts we cited in our pitch deck.<sup class="note-ref"><a href="appendix.html#note-7" aria-label="Appendix note 7: Market estimates">7</a></sup></p>
         </div>
         <div class="market-grid">
           <div class="market-stat"><strong>$180B</strong><span>HEAVY-LOGISTICS ADDRESSABLE MARKET · 2030 DECK ESTIMATE</span></div>
@@ -338,45 +306,43 @@
       <section class="risks section-wrap" aria-labelledby="risks-title">
         <div class="section-kicker"><span>08</span> OPEN ENGINEERING RISKS</div>
         <div class="risks-heading">
-          <h2 id="risks-title">The hard questions<br><span>are still ahead.</span></h2>
-          <p>The deck identifies these areas as risks and sketches possible mitigations. None are presented here as completed analysis or validated safeguards.</p>
+          <h2 id="risks-title">What we still need to test</h2>
+          <p id="ref-risks">These are the risks we’ve identified and the measures we’re considering.<sup class="note-ref"><a href="appendix.html#note-4" aria-label="Appendix note 4: Systems and engineering risks">4</a></sup></p>
         </div>
         <div class="risk-grid">
-          <article class="risk-card"><span>HYDROGEN &amp; LIFT GAS</span><h3>Containment and monitoring</h3><p>Leak detection and gas monitoring are proposed; the safety case and envelope architecture need detailed engineering.</p></article>
-          <article class="risk-card"><span>WEATHER</span><h3>Operational limits</h3><p>Storm-hold mooring and predictive routing are proposed. Safe wind limits remain to be defined.</p></article>
-          <article class="risk-card"><span>AUTONOMY</span><h3>Failure response</h3><p>Redundant flight stacks and failsafe behavior are proposed; reliability and failure modes need analysis and testing.</p></article>
-          <article class="risk-card"><span>CERTIFICATION &amp; STRUCTURE</span><h3>Evidence before operation</h3><p>The deck says regulatory engagement has not started and structural fatigue analysis remains future work.</p></article>
-          <article class="risk-card"><span>COST &amp; DELIVERY</span><h3>Cost and schedule uncertainty</h3><p>The deck proposes phased development and modular design; detailed budgets and delivery estimates are not established here.</p></article>
+          <article class="risk-card"><span>HYDROGEN &amp; LIFT GAS</span><h3>Containment and monitoring</h3><p>We propose leak detection and gas monitoring.</p></article>
+          <article class="risk-card"><span>WEATHER</span><h3>Wind and gust limits</h3><p><a class="text-link" href="#ground-tethering">Ground tethering <span aria-hidden="true">↑</span></a> is proposed for parking.<sup class="note-ref"><a href="appendix.html#note-5" aria-label="Appendix note 5: Ground tethering and wind limits">5</a></sup></p></article>
+          <article class="risk-card"><span>AUTONOMY</span><h3>Failure response</h3><p>We propose redundant flight stacks and failsafe behavior.</p></article>
+          <article class="risk-card"><span>CERTIFICATION &amp; STRUCTURE</span><h3>Evidence before operation</h3><p>Structural fatigue analysis and regulatory engagement are on the development roadmap.<sup class="note-ref"><a href="appendix.html#note-4" aria-label="Appendix note 4: Systems and engineering risks">4</a></sup></p></article>
+          <article class="risk-card"><span>COST &amp; DELIVERY</span><h3>Cost and schedule uncertainty</h3><p>We propose developing the airship in phases and designing it in modules.</p></article>
         </div>
       </section>
 
       <section class="stage" id="stage" aria-labelledby="stage-title">
-        <div class="stage-orbit" aria-hidden="true"></div>
         <div class="stage-content">
           <p class="eyebrow"><span class="eyebrow-dot"></span> Where the work stands</p>
-          <h2 id="stage-title">A concept today.<br><span>Questions to solve next.</span></h2>
-          <p>Team Vayu describes a parametric 3D CAD model as its current concept-stage deliverable. Detailed design, structural analysis, system validation, prototyping, testing, and regulatory engagement remain future work; the deck states that regulatory engagement has not begun.</p>
-          <a class="button button-light" href="#team">Meet the team <span aria-hidden="true">↓</span></a>
+          <h2 id="stage-title">Where we stand</h2>
+          <p id="ref-stage">Our current design is a parametric 3D CAD model.<sup class="note-ref"><a href="appendix.html#note-8" aria-label="Appendix note 8: Project status">8</a></sup></p>
+          <a class="button button-light" href="#team">What’s next <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="stage-stamp"><span>TEAM</span><strong>V</strong><span>2026 / CONCEPT</span></div>
       </section>
 
       <section class="team section-wrap" id="team" aria-labelledby="team-title">
-        <div class="section-kicker"><span>09</span> THE TEAM &amp; NEXT STEPS</div>
+        <div class="section-kicker"><span>09</span> ABOUT US</div>
         <div class="team-heading">
-          <h2 id="team-title">A concept ready<br><span>for development.</span></h2>
-          <p>The pitch presents Team Vayu as a focused concept-design team and identifies partnership, early design funding, integration facilities, and an IP framework as proposed next-step needs—not secured commitments.</p>
+          <h2 id="team-title">What we’re working on</h2>
+          <p id="ref-team">Next, we want to find partners, secure early design funding and space to integrate our systems, and set up an IP framework.<sup class="note-ref"><a href="appendix.html#note-9" aria-label="Appendix note 9: Partnerships and next steps">9</a></sup></p>
         </div>
         <div class="team-grid">
           <article class="team-card"><span>01 / DESIGN</span><h3>Airframe &amp; aerodynamics</h3><p>Concept work on buoyant aircraft, hull aerodynamics, and structural design.</p></article>
           <article class="team-card"><span>02 / AUTONOMY</span><h3>Flight systems</h3><p>Research into redundant avionics architecture, autopilot integration, and failsafe logic.</p></article>
           <article class="team-card"><span>03 / ENERGY</span><h3>Propulsion &amp; power</h3><p>Early study of electric propulsion and solar-energy budgets for long-range flight.</p></article>
-          <article class="team-card"><span>04 / DELIVERABLE</span><h3>Parametric 3D CAD</h3><p>The deck identifies the concept CAD model as the team's primary deliverable today.</p></article>
+          <article class="team-card"><span>04 / DELIVERABLE</span><h3>Parametric 3D CAD</h3><p>Our CAD model brings the concept together in one place.</p></article>
         </div>
         <article class="founder-profile">
           <span class="system-index">FOUNDER &amp; LEAD ENGINEER</span>
           <h3>Kabeer Dave</h3>
-          <p>Kabeer Dave is the founder and lead engineer of Team Vayu, leading the development of the airship concept.</p>
+          <p>I founded Vayu to explore where airships could make a difference. I lead the engineering work on our airship concepts.</p>
         </article>
         <a class="button team-button" href="https://github.com/Vayu-Maverick/vayu">Explore the project on GitHub <span aria-hidden="true">↗</span></a>
       </section>
@@ -387,7 +353,7 @@
         <span class="brand-mark" aria-hidden="true">V</span>
         <span class="brand-name">TEAM <strong>VAYU</strong></span>
       </a>
-      <span class="footer-note">A 2026 autonomous heavy-lift airship concept proposal.</span>
+      <a class="footer-link" href="appendix.html">Appendix</a>
       <a class="footer-link" href="https://github.com/Vayu-Maverick/vayu">Project repository <span aria-hidden="true">↗</span></a>
       <span class="copyright">© Team Vayu · 2026</span>
     </footer>
