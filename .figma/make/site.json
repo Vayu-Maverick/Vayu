@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Explore an airship-focused portfolio with a more personal introduction and a survey variant, featuring authentic imagery and a polished, human feel.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
