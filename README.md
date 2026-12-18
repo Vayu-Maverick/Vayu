@@ -8,6 +8,8 @@ Vayu is Team Vayu's concept for an autonomous, heavy-lift airship designed to de
 
 The heavy-lift proposal combines a buoyant hull, distributed electric propulsion, autonomous flight systems with remote oversight, and winch-lowered cargo pods. A separate smaller-airship concept is intended to support long-endurance mapping and surveying.
 
+A proposed ground tethering system would help keep the heavy-lift airship in place when parked in stronger winds. Mooring loads, anchor requirements, and safe wind and gust limits have not been validated.
+
 ```mermaid
 flowchart LR
     Lift["Buoyant hull<br/>Hydrogen lift concept<br/>Helium safety envelopes proposed"]
